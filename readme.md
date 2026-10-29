@@ -1,3 +1,3 @@
 # API REST NodeJS com Express
 
- - Repositório apenas para ensino.
+ - Repositório apenas para estudos.
